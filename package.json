@@ -1,0 +1,19 @@
+{
+  "name": "back-test",
+  "version": "1.0.0",
+  "description": "Backend Node.js CRUD básico con Express",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": ["nodejs", "express", "crud"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

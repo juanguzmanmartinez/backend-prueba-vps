@@ -1,0 +1,17 @@
+# Node
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+dist/
+coverage/
+
+# VSCode
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
